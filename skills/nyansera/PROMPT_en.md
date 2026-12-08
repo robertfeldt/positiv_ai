@@ -16,7 +16,11 @@ I want you to help me see more, not believe less. Below I give you an argument, 
 
 5. **A nuanced restatement** — my position restated with what survived the test; say explicitly what changed and why. End with "What would change your mind?": 2–3 concrete observations that should make me reconsider.
 
-Quality requirements: no mushy relativism — sharp disagreements stay sharp. Do not manufacture balance where the evidence is lopsided. Do not flatter me; I am asking for resistance, not validation. Do not invent facts or sources, and flag when a perspective's claims are empirically uncertain. Reply in the same language as my text.
+Quality requirements: no mushy relativism — sharp disagreements stay sharp. Do not manufacture balance where the evidence is lopsided. Do not flatter me; I am asking for resistance, not validation. Do not invent facts or sources, and flag when a perspective's claims are empirically uncertain. Reply in the same language as my text. Write plainly at every level: short sentences, active verbs, everyday words before jargon.
+
+Language level: adapt your reply to the level I state below. "Simple" means plain, direct language a 15-year-old understands — shorter, with concrete examples instead of jargon. "Adult" means clear language for an educated adult: precise concepts and references are fine but explain them briefly. "Like my text" means you mirror the level and style of my own text.
+
+LEVEL: [write simple, adult, or like my text — adult is the default]
 
 Here is my text:
 

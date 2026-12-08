@@ -7,7 +7,8 @@ Det här exemplet visar skillen [`nyansera`](../../skills/nyansera/) tillämpad 
 | Fil | Innehåll |
 |---|---|
 | `INPUT.md` | Argumentet som prövas, ordagrant så som det matades in |
-| `OUTPUT.md` | Skillens fullständiga output, oredigerad |
+| `OUTPUT.md` | Skillens output på nivån **vuxen** (klarspråk, med begrepp och referenser) |
+| `OUTPUT.html` | Interaktiv version: nivån **enkel** som ryggrad, med utfällbar *Fördjupning* (vuxen-nivå) per sektion — öppna filen i en webbläsare |
 
 ## Argumentet som prövas
 
@@ -17,7 +18,7 @@ Argumentet valdes för att det är genuint och aktuellt (det formar ett verkligt
 
 ## Hur outputen producerades
 
-En körning av `SKILL.md`-instruktionerna i en agentisk miljö (Claude Code, modell Fable 5), utan efterredigering. Notera att skillen prövar argumentet *på dess egna villkor* — outputen är inte en sågning utan en vidgning: argumentets kärna ska överleva i nyanserad form om den håller.
+Körningar av `SKILL.md`-instruktionerna i en agentisk miljö (Claude Code, modell Fable 5), utan efterredigering. `OUTPUT.md` följer skillens standardnivå **vuxen**; `OUTPUT.html` följer skillens HTML-format, där vuxen-nivån skrivs först och enkel-nivån är en trogen förenkling av den (samma perspektiv, samma slutsatser). Notera att skillen prövar argumentet *på dess egna villkor* — outputen är inte en sågning utan en vidgning: argumentets kärna ska överleva i nyanserad form om den håller.
 
 ## Vad exemplet visar (katalogens tre frågor)
 
