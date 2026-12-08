@@ -58,8 +58,6 @@ Comment on my essay's argument. Don't rewrite a single sentence.
 Ask me hard questions about my project plan until we both know where it's weak.
 ```
 
-**A longer one: see more sides of any argument.** The [nuance prompt](../../skills/nyansera/PROMPT_en.md) from this repository asks the AI for your hidden assumptions, several genuinely different perspectives, the strongest counter-argument, and what should make you change your mind.
-
 **And one for building** (see [Build for your own frustration](#build-for-your-own-frustration)):
 
 ```
