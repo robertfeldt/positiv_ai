@@ -178,6 +178,18 @@ The dot clusters on my slide are an illustration of "more alike". They are not t
 
 **My rule.** Sketch your own idea first. Then ask for three directions that each break a different convention. You choose: that choice is the creative act.
 
+**Against "more alike".** Newer research points the same way as this rule:
+
+- When the AI asks you questions that make you develop your own idea, instead of rewriting it for you, your idea still gets better, and you keep more variety and more sense that the idea is yours. Rewriting gave the biggest quality boost, but at the cost of both. ([Maier, Schneider & Feuerriegel](https://arxiv.org/abs/2510.23324), two experiments with 486 and 640 participants.)
+- Asking the AI first to plan several clearly different directions, and then to develop each one, gives a more varied set of ideas without losing quality. ([Ibrahim, Azad & Baten, "Anchorless Diversification"](https://arxiv.org/abs/2605.30150))
+- AI models drift towards the most typical answer, partly because people training them prefer familiar text. A simple counter-move is to ask for several answers *with their probabilities* and to keep the unusual ones. In creative writing this gave 1.6–2.1 times more variety. ([Zhang et al., "Verbalized Sampling"](https://arxiv.org/abs/2510.01171), ICML 2026; [code and examples](https://github.com/CHATS-lab/verbalized-sampling))
+
+A prompt to try:
+
+```
+Give me 5 clearly different ideas for [my project], each with the probability that a typical AI would suggest it. Only include ideas with a probability under 10%.
+```
+
 - Doshi, A. R., & Hauser, O. P. (2024). [Generative AI enhances individual creativity but reduces the collective diversity of novel content](https://doi.org/10.1126/sciadv.adn5290). *Science Advances* 10, eadn5290. Open access, CC BY 4.0.
 
 ---
