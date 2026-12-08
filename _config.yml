@@ -1,0 +1,12 @@
+title: Positiv AI
+tagline: AI för nyans, förståelse och delaktighet
+description: En katalog med positiva exempel på hur AI kan användas för ökad förståelse och gemenskap.
+lang: sv
+plugins:
+  - jekyll-seo-tag
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - "*.key"

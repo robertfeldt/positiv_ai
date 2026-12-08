@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'sv' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/mark.svg' | relative_url }}">
+  <style>
+    :root { --ink:#1B1F3B; --muted:#6C7A92; --amber:#E8A33D; --line:#E3E7EF; --soft:#F3F5F9; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:#fff; font:17px/1.65 "Avenir Next","Segoe UI",system-ui,-apple-system,sans-serif; }
+    header.site { border-bottom:1px solid var(--line); }
+    header.site .in, main, footer.site .in { max-width:780px; margin:0 auto; padding:0 22px; }
+    header.site .in { display:flex; align-items:center; gap:14px; padding-top:18px; padding-bottom:18px; }
+    .brand { display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--ink); }
+    .brand img { width:40px; height:40px; }
+    .brand .name { font-size:24px; font-weight:700; letter-spacing:-0.01em; line-height:1; }
+    .brand .name span { color:var(--amber); }
+    .brand .tag { display:block; font-size:13px; font-weight:400; color:var(--muted); margin-top:4px; letter-spacing:0; }
+    main { padding-top:28px; padding-bottom:48px; }
+    h1 { font-size:2.1em; line-height:1.15; margin:.4em 0 .5em; letter-spacing:-0.015em; }
+    h2 { font-size:1.45em; margin-top:2em; padding-top:.2em; }
+    h3 { font-size:1.15em; margin-top:1.6em; }
+    a { color:#2A6A93; } a:hover { color:var(--ink); }
+    hr { border:0; border-top:1px solid var(--line); margin:2.4em 0; }
+    code, pre { font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:.88em; }
+    pre { background:var(--soft); border-left:4px solid var(--amber); padding:12px 16px; border-radius:8px; overflow-x:auto; white-space:pre-wrap; }
+    :not(pre) > code { background:var(--soft); padding:.1em .35em; border-radius:4px; }
+    table { border-collapse:collapse; width:100%; margin:1em 0; font-size:.94em; display:block; overflow-x:auto; }
+    th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { background:var(--soft); }
+    blockquote { margin:1em 0; padding:.2em 1em; border-left:4px solid var(--line); color:var(--muted); }
+    footer.site { border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+    footer.site .in { padding-top:18px; padding-bottom:28px; }
+  </style>
+</head>
+<body>
+  <header class="site"><div class="in">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/mark.svg' | relative_url }}" alt="">
+      <span class="name">Positiv <span>AI</span><span class="tag">{{ site.tagline }}</span></span>
+    </a>
+  </div></header>
+  <main>
+{{ content }}
+  </main>
+  <footer class="site"><div class="in">Robert Feldt · Chalmers tekniska högskola · <a href="https://github.com/robertfeldt/positiv_ai">Källkod på GitHub</a></div></footer>
+</body>
+</html>

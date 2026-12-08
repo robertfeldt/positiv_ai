@@ -1,12 +1,13 @@
 ---
 title: "Life with AI: the hands-on picture"
+lang: en
 ---
 
 # Life with AI: the hands-on picture
 
 *Robert Feldt, Chalmers University of Technology. Opening talk at the Göteborg watch party for Nobel Week Dialogue, Svenska Mässan, 9 December 2026.*
 
-This page has the details behind my slides: the prompts to copy, how the studies were done, and where every number comes from. Every study number below was checked against the full text of the source.
+This page has the details behind my slides: the prompts to copy, how the studies were done, and where every number comes from.
 
 **Contents**
 
