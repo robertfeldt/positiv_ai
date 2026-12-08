@@ -136,9 +136,9 @@ I built Handla, a shared shopping list that learns the order I walk through each
 
 You can do the same, without a server:
 
-1. **Find the annoyance.** A homework schedule, a training log, the band's setlist, who owes whom after the trip.
+1. **Find the annoyance.** A homework schedule, a training log, the band's setlist, who owes whom after the trip, a quiz before the test, which bus you need to run for.
 2. **Describe it to an AI.** *"I'm annoyed by X. Ask me questions, then build the simplest app that fixes it."* Claude, ChatGPT and Gemini can all build small web apps right in the chat window.
-3. **Let a friend try it.** If someone else uses it for a week, you've built something real. Then move on to a coding agent.
+3. **Use it, and keep changing it.** Whenever something bugs you, ask for a change. It doesn't have to be for anyone else: software just for you is reason enough. When you outgrow the browser, move on to a coding agent.
 
 ---
 
