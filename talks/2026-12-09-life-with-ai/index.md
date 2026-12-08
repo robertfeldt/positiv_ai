@@ -75,6 +75,8 @@ On the other side, Sam Altman, CEO of OpenAI, wrote in 2025 that "in the 2030s, 
 
 My point is not that one side is right. It's that you can test a lot of this yourself, and form your own judgement.
 
+So don't take either side's word for it, and don't decide on gut feeling alone. Both the worried and the enthusiastic have reasons to sound certain. Try the tools yourself: see what they do well, where they fail, and how they change the way you think and work. Then read what the research says, and compare it with what you saw. That way your view is your own, built on your own experience, not borrowed from whoever sounded most convincing.
+
 - PauseAI Sverige, [event page for the demonstration on 5 December 2026](https://pauseai.se/evenemang/2026-12-05-demonstration-kontrollera-ai/)
 - Sam Altman, ["The Gentle Singularity"](https://blog.samaltman.com/the-gentle-singularity) (2025)
 
