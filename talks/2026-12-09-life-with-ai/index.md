@@ -105,7 +105,7 @@ The protein on the slide is human myoglobin, which stores oxygen in your muscles
 
 Demis Hassabis and John Jumper shared half of the 2024 Nobel Prize in Chemistry for AlphaFold. David Baker received the other half, for computational protein design.
 
-- The model is [AF-P02144-F1 in the AlphaFold Protein Structure Database](https://alphafold.ebi.ac.uk/entry/P02144) (EMBL-EBI, CC BY 4.0). I drew the image for this talk.
+- The model is [AF-P02144-F1 in the AlphaFold Protein Structure Database](https://alphafold.ebi.ac.uk/entry/P02144) (EMBL-EBI, CC BY 4.0).
 - [The Nobel Prize in Chemistry 2024](https://www.nobelprize.org/prizes/chemistry/2024/summary/)
 
 ---
@@ -210,5 +210,5 @@ Both percentages are compared with students who had no AI. The free helper made 
 - Commodore 128: Evan-Amos; Amiga 500: Bill Bertram, CC BY-SA, Wikimedia Commons
 - March for an AI treaty, Paris, 14 November 2026: GrandEscogriffe, CC BY 4.0, Wikimedia Commons
 - Sam Altman: TechCrunch, CC BY 2.0, Wikimedia Commons
-- Myoglobin: AlphaFold DB model AF-P02144-F1 (EMBL-EBI, CC BY 4.0), drawn for this talk
+- Myoglobin: AlphaFold DB model AF-P02144-F1 (EMBL-EBI, CC BY 4.0)
 - The "dream" image: AI-generated for one of my talks in 2023
