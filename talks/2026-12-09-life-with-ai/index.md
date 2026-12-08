@@ -66,6 +66,17 @@ Ask me hard questions about my project plan until we both know where it's weak.
 I'm annoyed by X. Ask me questions, then build the simplest app that fixes it.
 ```
 
+
+### Going deeper: skills for coding agents
+
+A *skill* is a longer set of instructions that a coding agent (Claude Code, Codex, OpenCode, Pi and others) can load and follow. Skills can run a whole working method, not just answer one question. Some worth trying:
+
+- **[nyansera / nuance](../../skills/nyansera/)** (this repository): tests an argument against hidden assumptions, genuinely different perspectives and the strongest counter-argument. Also works as a plain prompt in any chat: [English](../../skills/nyansera/PROMPT_en.md), [Swedish](../../skills/nyansera/PROMPT.md).
+- **[teach](https://github.com/mattpocock/skills/tree/main/skills/productivity/teach)** by Matt Pocock: teaches you a topic over many sessions. It starts from *why* you want to learn it, keeps a record of what you have learned, and builds lessons and cheat sheets in a folder on your computer.
+- **[grill-me](https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me)** by Matt Pocock: the AI interviews you about a plan, question by question, until every open decision is settled. A longer version of the "Grill my plan" prompt above.
+
+Matt Pocock's skills are free and open source (MIT licence). The [whole collection](https://github.com/mattpocock/skills) has more, mostly for programmers.
+
 ---
 
 ## Hopes and fears
