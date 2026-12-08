@@ -17,7 +17,7 @@ This page has the details behind my slides: the prompts to copy, how the studies
 4. [Discovery: AlphaFold](#discovery-alphafold)
 5. [Chatbots, agents and recursive self-improvement](#chatbots-agents-and-recursive-self-improvement)
 6. [Build for your own frustration](#build-for-your-own-frustration)
-7. [Creativity: better, but more alike](#creativity-better-but-more-alike)
+7. [Creativity with AI: better, but more alike](#creativity-with-ai-better-but-more-alike)
 8. [Learning: doing it for you, or with you?](#learning-doing-it-for-you-or-with-you)
 9. [Getting started this Christmas](#getting-started-this-christmas)
 10. [Image credits](#image-credits)
@@ -156,7 +156,7 @@ You can do the same, without a server:
 
 ---
 
-## Creativity: better, but more alike
+## Creativity with AI: better, but more alike
 
 **The study.** Doshi and Hauser ran an online experiment with 293 writers, each writing a short story of about eight sentences. Writers were randomly put into one of three groups:
 
