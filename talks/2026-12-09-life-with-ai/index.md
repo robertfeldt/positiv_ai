@@ -72,11 +72,13 @@ A *skill* is a longer set of instructions that a coding agent (Claude Code, Code
 - **[nyansera / nuance](../../skills/nyansera/)** (this repository): tests an argument against hidden assumptions, genuinely different perspectives and the strongest counter-argument. Also works as a plain prompt in any chat: [English](../../skills/nyansera/PROMPT_en.md), [Swedish](../../skills/nyansera/PROMPT.md).
 - **[teach](https://github.com/mattpocock/skills/tree/main/skills/productivity/teach)** by Matt Pocock: teaches you a topic over many sessions. It starts from *why* you want to learn it, keeps a record of what you have learned, and builds lessons and cheat sheets in a folder on your computer.
 - **[grill-me](https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me)** by Matt Pocock: the AI interviews you about a plan, question by question, until every open decision is settled. A longer version of the "Grill my plan" prompt above.
+- **[discernment-nudge](https://github.com/anthropics/skills/tree/main/skills/discernment-nudge)** by Anthropic: after an answer you might act on, the AI adds two or three short questions that help you check the facts, question the reasoning and notice what is missing. A habit worth having whether or not an AI is involved.
+- **[skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator)** by Anthropic: helps you write your own skills, test them and improve them. A good place to start once you want to teach an AI to work your way.
 
 
-Both collections, [Matt Pocock's skills](https://github.com/mattpocock/skills) and [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan (its main skill is *poteto-mode*), are free and open source (MIT licence). They are written mainly for programmers, but much of them works just as well for other knowledge work: planning a project, learning a subject, writing and checking a report.
+[Matt Pocock's skills](https://github.com/mattpocock/skills), [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan (its main skill is *poteto-mode*) and [Anthropic's skills](https://github.com/anthropics/skills) are all free and open source. They are written mainly for programmers, but much of them works just as well for other knowledge work: planning a project, learning a subject, writing and checking a report.
 
-They are also the best way to learn how to *write* skills: open the files and read them. A skill is plain text, and good ones show how to break a job into steps, what to check, and when to stop and ask. I think writing skills will become one of the most important abilities of the coming years: it is how you teach an AI to work the way you want.
+These collections are also the best way to learn how to *write* skills: open the files and read them. A skill is plain text, and good ones show how to break a job into steps, what to check, and when to stop and ask. I think writing skills will become one of the most important abilities of the coming years: it is how you teach an AI to work the way you want.
 
 ---
 
