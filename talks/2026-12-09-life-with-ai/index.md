@@ -230,7 +230,7 @@ Both percentages are compared with students who had no AI. The free helper made 
 - **Start free** in the browser with Claude, ChatGPT or Gemini. Free plans let you build and share small apps, but an app may not remember what you entered between visits: on Claude, for example, storing data in an app starts with the paid Pro plan.
 - **When you want more, try a coding agent.** From the companies there are Claude Code, OpenAI Codex and Google Antigravity. There are also open-source agents such as OpenCode and Pi, where you can see how they work and choose which AI model to use. Prices and free tiers change often, so check each product's own pricing page.
 - **Check the age limits.** Claude's consumer service is for people aged 18 and over. Other services require a guardian's permission if you are under 18.
-- **Build something** small enough to finish and useful enough that someone else would try it.
+- **Build something** small enough to finish and useful enough that you actually use it. It's perfectly fine if it's only for you, or for your grandma. It doesn't need users or an audience to be worth building.
 
 ---
 
