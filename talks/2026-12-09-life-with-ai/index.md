@@ -31,7 +31,7 @@ Use these to make AI think *with* you rather than *for* you. Paste one in at the
 **One hint at a time**
 
 ```
-Don't give me the answer. Give me one hint, then wait for my attempt.
+Don't give me the answer, even if I ask for it. Give me one hint, then wait for my attempt.
 ```
 
 **Quiz me**
@@ -45,7 +45,7 @@ Even better: paste your own notes on the topic and ask it to quiz you on them. Y
 **Find my gaps**
 
 ```
-I'll explain [topic] to you. Find the gaps in my explanation.
+I'll explain [topic] to you. Find the gaps in my explanation, but let me fix them myself.
 ```
 
 **Critique, don't rewrite**
@@ -57,7 +57,7 @@ Comment on my essay's argument. Don't rewrite a single sentence.
 **Grill my plan**
 
 ```
-Ask me hard questions about my project plan until we both know where it's weak.
+Ask me hard questions about my project plan, one at a time, until we both know where it's weak.
 ```
 
 **And one for building** (see [Build for your own frustration](#build-for-your-own-frustration)):
