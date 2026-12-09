@@ -37,8 +37,10 @@ Don't give me the answer. Give me one hint, then wait for my attempt.
 **Quiz me**
 
 ```
-Ask me one question at a time on this chapter. Tell me what I got wrong and why.
+Ask me one question at a time about [topic]. Tell me what I got wrong and why.
 ```
+
+Even better: paste your own notes on the topic and ask it to quiz you on them. Your notes are yours to share, which a textbook chapter usually isn't, and writing them is part of the learning.
 
 **Find my gaps**
 
