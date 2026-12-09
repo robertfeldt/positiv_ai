@@ -7,6 +7,8 @@ lang: en
 
 *Robert Feldt, Chalmers University of Technology. Opening talk at the Göteborg watch party for Nobel Week Dialogue, Svenska Mässan, 9 December 2026.*
 
+**[Download the slides (PDF, 15 MB)](feldt_life_with_ai_slides_2026-12-09.pdf)**
+
 This page has the details behind my slides: the prompts to copy, how the studies were done, and where every number comes from.
 
 **Contents**
